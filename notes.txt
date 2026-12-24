@@ -1,2 +1,3 @@
 Practical 4
 Line added by member 2
+In the fast-paced world of software development, managing changes to source code across teams of programmers is a monumental challenge. Without a structured system to track edits, developers risk overwriting each other’s work, losing critical progress, and introducing untraceable bugs. Git, a free and open-source distributed version control system (DVCS), was created to solve this exact problem. Since its inception, Git has become the global industry standard for tracking code changes, coordinating collaborative work, and preserving the complete history of software projects.
